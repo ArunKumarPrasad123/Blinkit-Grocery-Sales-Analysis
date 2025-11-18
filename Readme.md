@@ -29,6 +29,6 @@ This project focuses on analyzing **Blinkit grocery sales performance** using an
 
 ---
 
-👤 **Project by:** Rajnish Ranjan Soren  
+👤 **Project by:** Arun Kumar Prasad
 ✨ **Highlight:** Designed a real-time, interactive Excel dashboard analyzing 8,500+ transactions to provide actionable business insights for Blinkit.
 
